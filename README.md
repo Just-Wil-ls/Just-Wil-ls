@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Wilmar C. Opiña II 👋
 
-<!--
-**Just-Wil-ls/Just-Wil-ls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS in Computer Science student at **STI College Dasmariñas** (2024 – Present | Cumulative GWA: 1.62) based in Kawit, Cavite. Incoming OJT applicant with hands-on experience in Unity/AR mobile development, Android (ExoPlayer), Firebase multiplayer synchronization, and cybersecurity fundamentals.
 
-Here are some ideas to get you started:
+**Email:** Jjwilmaropina2@gmail.com  
+**GitHub:** [Just-Wil-ls](https://github.com/Just-Wil-ls)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Featured Projects
+
+> *Note: Source repositories for these team projects are kept private to protect collaborator work and backend configurations. Walkthroughs and demos are available upon request.*
+
+### HARAYA: Philippine Myths and Legends — Gamifying Filipino Cultural Heritage using AR
+**Developer (AR, Scripting, UI & Multiplayer)** · *October 2025 – November 2026*  
+`Unity (C#)` `ARCore` `Firebase` `GitHub`
+- Collaborated in a 4-member thesis team to build a 3-player cooperative AR mobile game featuring 3D exploration across Luzon, Visayas, and Mindanao chapters, inventory systems, and save/load state management.
+- Built UI systems and AR battle transitions incorporating rhythm-based combat, Baybayin-tracing minigames, and item-based weakness mechanics.
+- Implemented Firebase-backed real-time multiplayer synchronization, anonymous authentication, and database security rules for unique player IDs, while debugging frame drops and state-sync issues via GitHub to maintain mobile performance stability.
+
+### Glancelator: Real-Time Translation
+**Developer (UI & Feature Integration)** · *August 2025 – November 2025*  
+`Web Browser / Extension` `Google Apps Script` `UI/UX`
+- Contributed to a lightweight, account-free real-time translation web browser application and extension querying Google Apps Script endpoints for live on-screen auto-scanning, idiom contextualization, and PDF/Word document translation and export.
+- Implemented panel display modes and a dark mode interface (alongside language support including Spanish and Tagalog) to keep multi-panel translation workflows clear and responsive.
+
+### Music Ignite
+**Android Developer (Frontend & Backend)** · *March 2025*  
+`Android` `ExoPlayer` `GitHub`
+- Collaborated on an interactive Android learning application using GitHub version control, progressing from prototype to final APK to deliver video-based tutorials on major, minor, augmented, and diminished musical intervals.
+- Integrated ExoPlayer for smooth playback across multiple video tutorial screens, and organized navigation buttons and `TextView` elements with arrays for cleaner, easier-to-manage lesson controls.
+- Implemented Android Activity lifecycle management to release player resources and maintain stable playback states during pauses and screen transitions.
+
+---
+
+## Technical Skills
+- **Programming & Mobile/Game Dev:** Java, C#, Unity, ARCore, Android (ExoPlayer)
+- **Backend & Collaboration:** Firebase (Authentication, Real-Time Sync, Security Rules), Google Apps Script, Git & GitHub
+- **Security & Foundations:** Cybersecurity Fundamentals & Best Practices, General Computer Literacy & Software Navigation
+
+## Certifications & Achievements
+- **TESDA Programming (Java) NC III**
+- **CodeFest** — 3rd Place (Certificate of Participation)
+- **Cyber Guardians: Empowering Today's Defender Securing Tomorrow Digital Nation**
+- **Java Fundamentals**
